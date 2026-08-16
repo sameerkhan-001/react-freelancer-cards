@@ -1,16 +1,54 @@
-# React + Vite
+# React Freelancer Cards
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A dynamic freelancer card interface built with React.
 
-Currently, two official plugins are available:
+The project displays multiple freelancer profiles with dynamic information such as availability, hourly rate, role, company, skills, bio, profile image, and button styling.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## React Compiler
+* Reusable Card component
+* Dynamic rendering using an array of objects
+* Props-based data passing
+* Dynamic freelancer information
+* Dynamic skills rendering with `map()`
+* Conditional styling for availability and skill badges
+* Conditional button styling
+* Lucide React icons
+* Flexbox-based card layout
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+* React
+* JavaScript
+* JSX
+* CSS
+* Lucide React
+* Vite
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## React Concepts Used
+
+* Functional Components
+* Component Reusability
+* Props
+* Arrays of Objects
+* `map()`
+* Nested Arrays
+* Conditional Rendering
+* Conditional Styling
+* Dynamic Content
+
+## Project Structure
+
+```text
+src/
+├── components/
+│   └── Card.jsx
+├── App.jsx
+├── App.css
+├── index.css
+└── main.jsx
+```
+
+## Author
+
+Sameer
